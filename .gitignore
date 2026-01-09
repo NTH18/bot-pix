@@ -1,0 +1,10 @@
+# Dependências (são muito pesadas, não sobe pro git)
+node_modules/
+
+# Segurança (Segredos, Tokens, IDs - PROIBIDO SUBIR)
+.env
+
+# Logs e arquivos de sistema
+npm-debug.log
+.DS_Store
+Thumbs.db
